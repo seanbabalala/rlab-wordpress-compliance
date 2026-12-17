@@ -8,7 +8,7 @@
  * Author URI: https://rlab.works
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: rlab-eu-einvoice-wc
+ * Text Domain: rlab-eu-einvoice-woocommerce
  * Requires at least: 6.2
  * Requires PHP: 8.0
  * WC requires at least: 8.0
@@ -117,14 +117,14 @@ class Rlab_EU_EInvoice_WC {
 	public static function add_checkout_fields( $fields ) {
 		$fields['billing']['billing_rlab_vat_id'] = array(
 			'type'        => 'text',
-			'label'       => __( 'EU VAT ID (Optional, B2B)', 'rlab-eu-einvoice-wc' ),
+			'label'       => __( 'EU VAT ID (Optional, B2B)', 'rlab-eu-einvoice-woocommerce' ),
 			'placeholder' => 'DE123456789',
 			'required'    => false,
 			'priority'    => 115,
 		);
 		$fields['billing']['billing_rlab_leitweg_id'] = array(
 			'type'        => 'text',
-			'label'       => __( 'Buyer Reference / German Leitweg-ID (Optional)', 'rlab-eu-einvoice-wc' ),
+			'label'       => __( 'Buyer Reference / German Leitweg-ID (Optional)', 'rlab-eu-einvoice-woocommerce' ),
 			'placeholder' => '991-12345-67',
 			'required'    => false,
 			'priority'    => 116,

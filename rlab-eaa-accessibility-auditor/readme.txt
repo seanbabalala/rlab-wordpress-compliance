@@ -1,8 +1,8 @@
 === rlab.works EAA Accessibility Auditor & Statement ===
-Contributors: rlabworks
+Contributors: rlab
 Tags: accessibility, wcag, eaa, bfsq, compliance
 Requires at least: 6.2
-Tested up to: 6.7
+Tested up to: 7.2
 Requires PHP: 8.0
 Stable tag: 1.0.0
 License: GPLv2 or later
